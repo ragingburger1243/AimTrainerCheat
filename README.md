@@ -1,5 +1,5 @@
 # AimTrainerCheat
-A Python script that cheats the Human Benchmark number memory test by reading the number from the page and typing it back automatically using Selenium.
+A Python script that cheats the Human Benchmark Aim trainer test by clicking the targets for you
 
 ## Setup
 ```
